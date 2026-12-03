@@ -10,7 +10,7 @@ The desktop README, user guide, and architecture guide are prepared for local re
 
 ## Capture identity and evidence
 
-The recordings came from a disposable Tart guest on macOS 15.7.7 ARM64 using the [November 17 package](evidence/ui-repair-2026-11-17/README.md). Grace reports 1.7.1 for this local beta package. Its executable SHA-256 is `9c3c7aff95e1c0d5d3f7a79be0cca8cab6d941c7a8421a92b92999ba1631ff77`. The paired Chrome companion was 1.1.2. The macOS Discord application was the official signed 0.0.422 build.
+The recordings came from a disposable Tart guest on macOS 15.7.7 ARM64 using the November 17 package. Grace reports 1.7.1 for this local beta package. Its executable SHA-256 is `9c3c7aff95e1c0d5d3f7a79be0cca8cab6d941c7a8421a92b92999ba1631ff77`. The paired Chrome companion was 1.1.2. The macOS Discord application was the official signed 0.0.422 build.
 
 - In the full walkthrough, the Writing profile starts with empty blocking lists. The capture shows adding Discord, Chess, YouTube, Instagram and Reddit through the native settings, then saving all five rules.
 - During the same protected round, process polling observed both Discord and Chess start and exit after launching them from Finder. Chrome reported `ERR_BLOCKED_BY_CLIENT` for each of the three fresh navigations.
