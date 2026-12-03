@@ -2,7 +2,7 @@
 
 # Implementation plans
 
-[Typography refinement](typography-refinement-plan.md) — owner accepted the isolated Inter/JetBrains preview. [PR #10](https://github.com/samir-scripts/grace/pull/10) merged to `dev` after its CI gates passed; this is not a release. The [before/after evidence](evidence/typography-refinement/README.md) belongs to the preview.
+[User guide](../docs/user-guide.md) · [Contributor guide](../CONTRIBUTING.md) · [Architecture guide](../docs/architecture.md)
 
 [Experimental betas and branded pages](experimental-beta-release-plan.md) — desktop 1.7.2-beta.1 and branded website/privacy pages published. The beta bundles signed Firefox 1.1.1. Windows/Ubuntu x64 runtime remains unverified for the beta; stable promotion still requires reviewed acceptance against the exact packages.
 
@@ -18,13 +18,11 @@ The nightly bundles AMO-signed Firefox 1.1.5 (SHA-256 `43b0d9ab3e9d8f597297c058a
 
 The dedicated macOS preview at `a79270b` retained Glass transparency at 0%, 50% and 100% across relaunches. Compact controls, draft retention, keyboard dismissal and date navigation were exercised. The follow-up at `ed98c5b` verified picker focus restoration and chart navigation in the packaged app. The Linux opaque fallback was checked on ARM64 at `a79270b`. Windows and Ubuntu x64 runtime acceptance remains open. [Packaged desktop checks](https://github.com/samir-scripts/grace/pull/14)
 
-[Desktop UI repair evidence](evidence/ui-repair-2026-11-17/README.md) records local macOS and Linux ARM64 checks; it does not certify the public beta or a nightly.
-
 [macOS companion pairing](evidence/macos-pairing-2026-11-17/README.md) records Grace 1.7.1 with Chrome Web Store 1.1.2 and signed Firefox and Zen 1.1.4.
 
 [Chrome extension release readiness](chrome-extension-release-readiness-plan.md) — macOS and Linux ARM64 packaged Chrome matrices passed on disposable guests; Linux x64 and Windows have not been tested. A custom Chrome data directory cannot discover the default native-host registration. Historical submission status is superseded by the dated records above.
 
-[grace. UI consistency and accessibility](grace-ui-consistency-plan.md) — implementation and verification ledger. [Batch 5 native/signing report](grace-ui-batch5-report.md): native development checks, Clippy and production build pass; signed 1.1.0 is approved and a packaged Zen update/reconnect passed; Firefox 115 support is retained with its consent fallback; pre-consent appearance and remaining browser acceptance are open.
+[Batch 5 native/signing report](grace-ui-batch5-report.md): native development checks, Clippy and production build pass; signed 1.1.0 is approved and a packaged Zen update/reconnect passed; Firefox 115 support is retained with its consent fallback; pre-consent appearance and remaining browser acceptance are open.
 
 [Reproducible Tart Zen/Discord acceptance](tart-focus-acceptance-plan.md) — implemented and verified in batches. [Evidence report](tart-focus-acceptance-report.md) records two-clone provisioning, native website/Discord checks, completion/reset repairs, explicit inconclusive cases and existing Clippy blockers.
 
@@ -45,9 +43,7 @@ The dedicated macOS preview at `a79270b` retained Glass transparency at 0%, 50% 
 - [x] [04-native-enforcers-macos-windows](subplans/04-native-enforcers-macos-windows.md)
 - [x] [05-timer-controller-interception](subplans/05-timer-controller-interception.md)
 - [x] [06-ipc-contract-stores](subplans/06-ipc-contract-stores.md)
-- [x] [07-ui-selector-titlebar](subplans/07-ui-selector-titlebar.md)
-- [x] [08-ui-settings-sessions](subplans/08-ui-settings-sessions.md)
-- [x] [09-ui-emergency-exit](subplans/09-ui-emergency-exit.md)
+- [x] Focus session selector, title bar, settings and emergency exit.
 - [x] [10-e2e-system-tests](subplans/10-e2e-system-tests.md)
 
 - Focus startup follow-up: browser participants are checked before applications are closed; the Rust bridge is exercised with an isolated Chromium extension, and the macOS application monitor has an opt-in disposable GUI fixture. Native timer-window and other-platform end-to-end checks remain outstanding.
